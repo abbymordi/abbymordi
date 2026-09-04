@@ -26,7 +26,7 @@ Worked as a SWE at nearly 10 leading companies including **Urban Outfitters**, *
 
 <div align="center">
 
-**[Portfolio](https://abigailmordiportfolio.vercel.app)** • **[LinkedIn](https://linkedin.com/in/yourusername)** • **[Email](mailto:your.email@example.com)**
+**[Portfolio](https://abigailmordiportfolio.vercel.app)** • **[LinkedIn](https://linkedin.com/in/abigailmordi)** • **[Email](mailto:abbymordi@gmail.com)**
 
 </div>
 
