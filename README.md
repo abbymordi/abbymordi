@@ -4,6 +4,15 @@
 
 <div align="center">
 
+<div align="center">
+
+# 🎬 [▶ FRONTIER FOUNDER'S VIDEO](https://youtu.be/vvcbOSIdjtA)
+
+**https://youtu.be/vvcbOSIdjtA**
+
+</div>
+
+---
 ### ⭐ **[→ View My Portfolio ←](https://abigailmordiportfolio.vercel.app)** ⭐
 
 </div>
