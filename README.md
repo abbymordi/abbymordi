@@ -6,9 +6,6 @@
 
 <div align="center">
 
-# 🎬 [▶ FRONTIER FOUNDER'S VIDEO](https://youtu.be/vvcbOSIdjtA)
-
-**https://youtu.be/vvcbOSIdjtA**
 
 </div>
 
